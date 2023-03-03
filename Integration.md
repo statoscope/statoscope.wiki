@@ -1,1 +1,0 @@
-You can use Webpack Runtime Analyzer everywhere when having an access to a web-view (browser pages, browser plugins, mobile browsers and applications, etc...).
