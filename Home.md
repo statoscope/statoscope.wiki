@@ -1,1 +1,1 @@
-Welcome to the webpack-runtime-analyzer wiki!
+Welcome to the Statoscope wiki!
