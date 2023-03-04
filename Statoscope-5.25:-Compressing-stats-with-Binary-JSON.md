@@ -2,7 +2,7 @@ We're excited to announce the release of Statoscope 5.25! This release introduce
 
 To achieve this improvement, we've implemented JSON binary encoding for stats data, which uses various techniques to reduce the number of bytes needed to encode data structures. These techniques include value deduplication and compact representation of strings and arrays. The result is a much smaller file size compared to standard JSON. This approach is particularly effective for large datasets over 10MB.
 
-You may be wondering why we didn't just use compression like gzip. While gzip compression alone can reduce file size, using binary encoding of data in conjunction with gzip compression is twice as effective. Moreover, binary encoding is specifically designed for JSON structure, taking into account its unique characteristics to achieve even smaller file sizes. While the compression ratio depends on the structure of input data, we've seen significant improvement with webpack's stats.
+You may be wondering why we didn't just use compression like gzip. When JSON is compressed using gzip, it is treated as a general text and compressed using general methods. However, by using a method designed specifically for the JSON structure, which takes into account its specific nature, the resulting size might be much smaller. While the compression ratio depends on the structure of input data, we've seen significant improvement with webpack's stats.
 
 Statoscope uses an experimental implementation of binary encoding by [Roman Dvornov](https://github.com/lahmatiy). The screenshot below shows a comparison of JSON binary encoding solutions, with the solution used in Statoscope marked as json-ext with a date as work is still in progress:
 
